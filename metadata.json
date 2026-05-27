@@ -1,0 +1,6 @@
+{
+  "name": "Bloc de Notas",
+  "description": "Una aplicación sencilla para tomar y guardar notas localmente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
